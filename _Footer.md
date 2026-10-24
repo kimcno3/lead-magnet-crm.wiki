@@ -1,1 +1,1 @@
-이 위키는 저장소 `docs/`의 읽기용 사본입니다. 원본: [https://github.com/kimcno3/lead-magnet-crm/tree/main/docs](https://github.com/kimcno3/lead-magnet-crm/tree/main/docs)
+이 위키는 제출물을 읽기 쉽게 요약한 안내서입니다. 세부 근거는 저장소의 [docs/](https://github.com/kimcno3/lead-magnet-crm/tree/main/docs)와 [ADR](https://github.com/kimcno3/lead-magnet-crm/tree/main/docs/adr)에 있습니다.
